@@ -65,7 +65,7 @@ The assembled through-hole prototype connects to the vehicle signal supply at XS
 - [PE3 parts list](docs/original-ru/turn-signal-indicator_PE3_parts-list.pdf)
 - [PCB drawing](docs/original-ru/turn-signal-indicator_PP_board-drawing.PDF)
 - [Assembly drawing](docs/original-ru/turn-signal-indicator_SB_assembly-drawing.pdf)
-- [Specification](docs/original-ru/turn-signal-indicator_SP_specifictaion.PDF)
+- [Specification](docs/original-ru/turn-signal-indicator_SP_specifictaion.pdf)
 - [CSV bill of materials](docs/turn-signal-indicator.csv)
 
 ## Additional Notes
