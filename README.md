@@ -2,6 +2,13 @@
 
 A compact, discrete-transistor audible indicator for a vehicle turn-signal circuit. The multivibrator generates the audio tone, while the vehicle flasher supplies the on/off rhythm. A push-pull transistor stage drives an external loudspeaker.
 
+## My Contribution
+
+I developed this project independently from the initial circuit design to the
+assembled device. I selected the components, designed the schematic and PCB,
+prepared the engineering documentation, and personally assembled and soldered
+the board.
+
 | Specification | Value |
 |---|---|
 | Supply voltage | 9–16 V DC (per project documentation) |
