@@ -37,7 +37,7 @@ The board measures 60 × 35 mm and has one copper layer. Components are mounted 
 
 ![PCB copper and component layers](hardware/images/pcb-layout.png)
 
-Editable Altium Designer project files are in [`hardware/altium/`](hardware/altium/). Manufacturing exports are provided as [Gerber files](fabrication/turn-signal-indicator_gerber.zip) and a [STEP 3D model](fabrication/turn-signal-indicator.step).
+To inspect or edit the design in Altium Designer, open [`hardware/altium/turn-signal-indicator.PrjPcb`](hardware/altium/turn-signal-indicator.PrjPcb). The schematic, PCB, and project libraries are in the same directory. Manufacturing exports are provided as [Gerber files](fabrication/turn-signal-indicator_gerber.zip) and a [STEP 3D model](fabrication/turn-signal-indicator.step).
 
 ## Built Device
 
